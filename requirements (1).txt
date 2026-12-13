@@ -1,0 +1,11 @@
+# Core deep-learning framework (version recorded in the Colab notebook)
+tensorflow==2.21.0
+
+# Data handling and visualisation
+numpy
+matplotlib
+seaborn
+Pillow
+
+# Machine-learning utilities and evaluation metrics
+scikit-learn
